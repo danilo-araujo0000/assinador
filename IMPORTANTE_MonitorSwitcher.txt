@@ -1,0 +1,38 @@
+====================================================
+  IMPORTANTE: MonitorSwitcherGUI.exe
+====================================================
+
+ANTES DE GERAR OS EXECUTÁVEIS:
+-------------------------------
+Você precisa colocar o arquivo MonitorSwitcherGUI.exe na pasta:
+
+  u:\build\caneta\caneta\monitormanager\
+
+Atualmente esta pasta contém apenas os arquivos XML:
+  - duplicartela.xml
+  - desligartela.xml
+
+O MonitorSwitcherGUI.exe é necessário para trocar as configurações
+de monitor automaticamente.
+
+
+ONDE ENCONTRAR O MonitorSwitcherGUI.exe:
+-----------------------------------------
+Você mencionou que ele está em @monitormanager/MonitorSwitcherGUI.exe
+Copie esse arquivo para a pasta monitormanager\ antes de executar
+o build.bat
+
+
+APÓS COPIAR O ARQUIVO:
+----------------------
+1. Execute build.bat novamente
+2. Os executáveis serão gerados com o MonitorSwitcherGUI.exe incluído
+
+
+ALTERNATIVA (Adicionar manualmente após o build):
+--------------------------------------------------
+Se você já gerou os executáveis, você pode:
+1. Copiar MonitorSwitcherGUI.exe para:
+   dist\AssinadorPDF\monitormanager\MonitorSwitcherGUI.exe
+
+====================================================

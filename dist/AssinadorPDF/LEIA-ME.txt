@@ -1,0 +1,100 @@
+====================================================
+  ASSINADOR PDF - GUIA DE USO
+====================================================
+
+ARQUIVOS INCLUIDOS:
+-------------------
+- AssinadorPDF.exe     : Aplicativo principal (GUI)
+- MonitorUtil.exe      : Utilitario de controle de monitor (Console)
+- DuplicarTela.bat     : Atalho para duplicar tela
+- DesligarTela.bat     : Atalho para desligar tela
+- _internal/           : Bibliotecas e dependencias (NAO APAGAR!)
+
+
+IMPORTANTE - MonitorSwitcherGUI.exe:
+-------------------------------------
+Para que o controle de monitores funcione, voce precisa colocar o
+arquivo MonitorSwitcherGUI.exe na pasta:
+
+  _internal\monitormanager\MonitorSwitcherGUI.exe
+
+Os arquivos XML ja estao incluidos:
+  - _internal\monitormanager\duplicartela.xml
+  - _internal\monitormanager\desligartela.xml
+
+
+COMO USAR:
+----------
+
+1. APLICATIVO PRINCIPAL (AssinadorPDF.exe):
+   - Execute AssinadorPDF.exe
+   - Selecione os PDFs que deseja assinar
+   - O aplicativo automaticamente duplica a tela ao iniciar
+   - Desenhe assinaturas e salve os PDFs
+   - Ao fechar, a tela volta ao normal
+
+2. UTILITARIO DE MONITOR (MonitorUtil.exe):
+   - Uso via linha de comando:
+     * MonitorUtil.exe duplicar   - Duplica a tela
+     * MonitorUtil.exe desligar   - Desliga a segunda tela
+
+   - Ou use os atalhos:
+     * DuplicarTela.bat  - Duplica a tela
+     * DesligarTela.bat  - Desliga a tela
+
+
+DISTRIBUICAO:
+-------------
+Para distribuir a aplicacao, copie toda esta pasta para onde quiser.
+Todos os arquivos necessarios estao incluidos.
+
+IMPORTANTE: Nao esqueca de adicionar o MonitorSwitcherGUI.exe!
+
+
+CONFIGURACOES:
+--------------
+O arquivo config.json armazena suas preferencias:
+- Espessura da caneta
+- Tamanho padrao da caixa de assinatura
+- Nivel de suavizacao
+- Pasta de salvamento padrao
+
+
+SOLUCAO DE PROBLEMAS:
+---------------------
+- Se os monitores nao mudarem:
+  1. Verifique se MonitorSwitcherGUI.exe esta em _internal\monitormanager\
+  2. Verifique se os arquivos XML estao corretos
+  3. Execute MonitorUtil.exe sem parametros para ver a ajuda
+
+- Se o aplicativo nao abrir:
+  1. Certifique-se de que a pasta _internal esta intacta
+  2. Execute AssinadorPDF.exe a partir desta pasta
+
+====================================================
+
+
+GERANDO NOVOS PERFIS XML EM OUTRAS MAQUINAS:
+---------------------------------------------
+Se voce mover o aplicativo para outro computador com
+configuracoes de monitor diferentes, siga estes passos:
+
+METODO 1 - Usar o atalho (Recomendado):
+  1. Execute o arquivo: ConfigurarMonitores.bat
+  2. O MonitorSwitcherGUI sera aberto
+  3. Configure seus monitores como desejar (duplicar, estender, etc.)
+  4. Clique em "Save Profile"
+  5. Salve como "duplicartela.xml" ou "desligartela.xml"
+  6. Os perfis serao salvos em _internal\monitormanager\
+
+METODO 2 - Manual:
+  1. Navegue ate: _internal\monitormanager\
+  2. Execute: MonitorSwitcherGUI.exe
+  3. Configure e salve os perfis conforme o Metodo 1
+
+IMPORTANTE:
+  - duplicartela.xml = perfil para duplicar telas
+  - desligartela.xml = perfil para desligar tela secundaria
+  - Os arquivos XML devem estar em: _internal\monitormanager\
+
+====================================================
