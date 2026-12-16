@@ -19,6 +19,12 @@ Para um primeiro teste, use uma cópia de um PDF sem dados reais:
 3. Clique em **Salvar**. Confira a pasta de salvamento configurada, ou selecione um destino quando o aplicativo solicitar.
 4. Reabra a saída em um leitor de PDF para conferir a página e a posição da imagem.
 
+## Onde fica o PDF assinado
+
+Em **Configurações → Pasta de Salvamento Padrão**, escolha uma pasta diferente da que contém os originais. Se essa pasta existir, o botão **Salvar** grava o resultado nela com o mesmo nome do PDF de entrada. Se a pasta não estiver configurada ou não existir, o aplicativo pede um destino.
+
+**Para manter o original, não salve no mesmo caminho.** Um PDF já existente no destino também pode ser substituído. Para guardar várias cópias, escolha nomes diferentes na janela de salvamento.
+
 ## Gerar os executáveis
 
 No Windows, com as dependências instaladas, o [`build.bat`](build.bat) usa o PyInstaller para empacotar `main.py` e o utilitário de monitor. A saída esperada fica em `dist\AssinadorPDF\`.
