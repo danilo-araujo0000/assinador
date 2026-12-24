@@ -19,6 +19,16 @@ Para um primeiro teste, use uma cópia de um PDF sem dados reais:
 3. Clique em **Salvar**. Confira a pasta de salvamento configurada, ou selecione um destino quando o aplicativo solicitar.
 4. Reabra a saída em um leitor de PDF para conferir a página e a posição da imagem.
 
+## Ajustar a aparência da assinatura
+
+Antes de iniciar o desenho, use o menu **Configurações**:
+
+- **Espessura da Caneta:** de 1 a 20, para controlar a largura do traço.
+- **Nível de Suavização:** de 1 (sem suavização) a 5 (máxima).
+- **Cor da Assinatura:** preto ou azul.
+
+Esses ajustes são usados ao abrir a próxima área de desenho. Durante o desenho, **Limpar (F6)** apaga o traço atual para refazê-lo; **Cancelar** fecha a área sem inserir a assinatura. Use **Confirmar** para inserir a imagem na área marcada e depois salve o PDF. Confira o resultado em uma cópia de teste antes de usar documentos reais.
+
 ## Onde fica o PDF assinado
 
 Em **Configurações → Pasta de Salvamento Padrão**, escolha uma pasta diferente da que contém os originais. Se essa pasta existir, o botão **Salvar** grava o resultado nela com o mesmo nome do PDF de entrada. Se a pasta não estiver configurada ou não existir, o aplicativo pede um destino.
