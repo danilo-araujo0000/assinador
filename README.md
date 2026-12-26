@@ -35,6 +35,14 @@ Em **Configurações → Pasta de Salvamento Padrão**, escolha uma pasta difere
 
 **Para manter o original, não salve no mesmo caminho.** Um PDF já existente no destino também pode ser substituído. Para guardar várias cópias, escolha nomes diferentes na janela de salvamento.
 
+## Trabalhar com vários PDFs
+
+É possível adicionar mais de um PDF na tela inicial. Na tela de assinatura, as setas ao lado do nome do arquivo alternam entre os documentos; o contador indica qual está aberto. As assinaturas inseridas permanecem associadas a cada documento durante a sessão.
+
+- **Salvar** gera somente o PDF atualmente aberto. Para salvar todos separadamente, navegue até cada arquivo e salve um por vez. Confira os nomes de destino, especialmente se os originais tiverem o mesmo nome em pastas diferentes.
+- **Imprimir** reúne todos os PDFs carregados, na ordem da lista inicial, incluindo as assinaturas inseridas na sessão. O aplicativo envia um PDF temporário à impressão (ou o abre para impressão manual, se necessário) e retorna à tela inicial. Essa ação não substitui o salvamento dos arquivos individuais.
+- Antes de clicar em **Fechar** ou **Imprimir**, salve cada documento que precisar conservar.
+
 ## Gerar os executáveis
 
 No Windows, com as dependências instaladas, o [`build.bat`](build.bat) usa o PyInstaller para empacotar `main.py` e o utilitário de monitor. A saída esperada fica em `dist\AssinadorPDF\`.
