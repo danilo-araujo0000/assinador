@@ -29,6 +29,14 @@ Antes de iniciar o desenho, use o menu **Configurações**:
 
 Esses ajustes são usados ao abrir a próxima área de desenho. Durante o desenho, **Limpar (F6)** apaga o traço atual para refazê-lo; **Cancelar** fecha a área sem inserir a assinatura. Use **Confirmar** para inserir a imagem na área marcada e depois salve o PDF. Confira o resultado em uma cópia de teste antes de usar documentos reais.
 
+## Corrigir uma assinatura antes de salvar
+
+- Dê um clique duplo sobre a imagem da assinatura já inserida para selecioná-la. Um contorno azul com quatro alças nos cantos indica a seleção.
+- Para reposicioná-la, arraste a imagem selecionada. Para alterar seu tamanho, arraste uma das alças azuis. A largura e a altura podem mudar independentemente; confira a proporção do traço.
+- Para remover a assinatura selecionada, pressione **Delete**. Se precisar refazer o desenho, marque novamente a área e clique em **Assinar**.
+
+Essas correções valem para as imagens inseridas na sessão, antes do salvamento. Para evitar alterações acidentais, confira a página e os limites da área escolhida e salve uma nova cópia do PDF.
+
 ## Onde fica o PDF assinado
 
 Em **Configurações → Pasta de Salvamento Padrão**, escolha uma pasta diferente da que contém os originais. Se essa pasta existir, o botão **Salvar** grava o resultado nela com o mesmo nome do PDF de entrada. Se a pasta não estiver configurada ou não existir, o aplicativo pede um destino.
