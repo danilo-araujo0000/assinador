@@ -19,6 +19,14 @@ Para um primeiro teste, use uma cópia de um PDF sem dados reais:
 3. Clique em **Salvar**. Confira a pasta de salvamento configurada, ou selecione um destino quando o aplicativo solicitar.
 4. Reabra a saída em um leitor de PDF para conferir a página e a posição da imagem.
 
+## Marcar rapidamente a área de assinatura
+
+- Dê um clique duplo sobre uma região livre da página para criar uma caixa de tamanho padrão, centralizada no ponto clicado. O contorno vermelho tracejado indica a área selecionada; clique em **Assinar** para abrir o desenho.
+- Em **Configurações → Tamanho Padrão da Caixa**, informe a largura (50 a 1000) e depois a altura (20 a 1000). A alteração só é salva após confirmar as duas medidas.
+- Para escolher uma área de outro tamanho, arraste o mouse sobre a página antes de clicar em **Assinar**. Confira se a caixa está inteiramente dentro da página e não cobre texto importante.
+
+Se já houver uma assinatura no ponto clicado, o clique duplo seleciona essa imagem em vez de criar uma nova área.
+
 ## Ajustar a aparência da assinatura
 
 Antes de iniciar o desenho, use o menu **Configurações**:
